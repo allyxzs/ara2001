@@ -1,0 +1,9 @@
+{
+  "tasks": 8,
+  "avg_minutes": 15,
+  "rooms": 5,
+  "no_go_zones": 2,
+  "window_hours": 4,
+  "charging_min": 45,
+  "priority_tasks": 3
+}
